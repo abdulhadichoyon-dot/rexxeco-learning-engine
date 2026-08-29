@@ -1,0 +1,17 @@
+{
+  "name": "rexxeco-learning-engine",
+  "version": "0.2.0",
+  "description": "Educational self-learning engine with a Python neural-network core and JavaScript orchestration layer.",
+  "main": "api/server.js",
+  "scripts": {
+    "start": "node api/server.js",
+    "test": "node tests/engine.test.js",
+    "train": "python ai/model.py",
+    "test:python": "python tests/model_test.py"
+  },
+  "engines": {
+    "node": ">=18",
+    "python": ">=3.10"
+  },
+  "license": "MIT"
+}

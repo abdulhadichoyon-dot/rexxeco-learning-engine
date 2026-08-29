@@ -1,0 +1,8 @@
+node_modules/
+.env
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+database/knowledge/tiny_model.json
+database/feedback/*.json
